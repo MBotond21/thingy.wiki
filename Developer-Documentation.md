@@ -1,6 +1,4 @@
-# 👨‍💻 Developer Guide
-
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -24,6 +22,8 @@ npm run preview
 ```
 
 ---
+
+## 👨‍💻 Developer Guide
 
 ### Project structure
 
