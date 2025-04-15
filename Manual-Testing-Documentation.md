@@ -22,9 +22,10 @@
 
 | Test Case ID | Description                            | Expected Result                                | Actual Result | Status |
 |--------------|----------------------------------------|-------------------------------------------------|----------------|--------|
-| ACC-01       | Access account page while logged out   | Redirected to login page or access denied       |                | [ ]    |
-| ACC-02       | Update profile picture                 | New picture is saved and displayed              |                | [ ]    |
-| ACC-03       | Update profile description             | New description saved and visible               |                | [ ]    |
+| ACC-01       | Access account page while logged out   | Redirected to login page                        | Redirected to login page | ✅    |
+| ACC-02       | Access account page while logged in    | Able to access the page, content shown correctly| Able to access, content shown | ✅    |
+| ACC-03       | Update profile picture                 | New picture is saved and displayed              | New picture saved, and displayed | ✅    |
+| ACC-04       | Update profile description             | New description saved and visible               | New description saved, and displayed| ✅    |
 
 ---
 
