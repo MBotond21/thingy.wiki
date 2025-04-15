@@ -11,10 +11,10 @@
 
 | Test Case ID | Description                   | Expected Result                              | Actual Result | Status |
 |--------------|-------------------------------|-----------------------------------------------|----------------|--------|
-| AUTH-01      | Register with valid details    | User account is created, redirected to login  |                | [ ]    |
-| AUTH-02      | Register with missing fields   | Error message shown, user not registered      |                | [ ]    |
-| AUTH-03      | Login with valid credentials   | Redirected to main page, user is logged in    |                | [ ]    |
-| AUTH-04      | Login with invalid credentials | Error message shown, login fails              |                | [ ]    |
+| AUTH-01      | Register with valid details    | User account is created, redirected to login  | User account is created as expected | ✅    |
+| AUTH-02      | Register with missing fields   | Error message shown, user not registered      | Correct error message, no registered user | ✅    |
+| AUTH-03      | Login with valid credentials   | Redirected to main page, user is logged in    | User correctly logged in | ✅    |
+| AUTH-04      | Login with invalid credentials | Error message shown, login fails              | Correct error message shown, no user logged in | ✅    |
 
 ---
 
