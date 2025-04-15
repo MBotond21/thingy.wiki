@@ -23,7 +23,7 @@ npm run preview
 
 ---
 
-## 👨‍💻 Developer Guide
+## Developer Guide
 
 ### Project structure
 
