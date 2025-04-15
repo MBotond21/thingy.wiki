@@ -1,4 +1,4 @@
-# 🎧 Thingy – Manual Testing Document
+# Thingy – Manual Testing Document
 
 ## Legend
 - ✅ = Pass
