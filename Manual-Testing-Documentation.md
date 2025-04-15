@@ -1,0 +1,90 @@
+# 🎧 Thingy – Manual Testing Document
+
+## 📋 Legend
+- ✅ = Pass
+- ❌ = Fail
+- 🚧 = Not yet tested
+
+---
+
+## 🔐 Authentication (Register + Login)
+
+| Test Case ID | Description                   | Expected Result                              | Actual Result | Status |
+|--------------|-------------------------------|-----------------------------------------------|----------------|--------|
+| AUTH-01      | Register with valid details    | User account is created, redirected to login  |                | [ ]    |
+| AUTH-02      | Register with missing fields   | Error message shown, user not registered      |                | [ ]    |
+| AUTH-03      | Login with valid credentials   | Redirected to main page, user is logged in    |                | [ ]    |
+| AUTH-04      | Login with invalid credentials | Error message shown, login fails              |                | [ ]    |
+
+---
+
+## 👤 Account Page
+
+| Test Case ID | Description                            | Expected Result                                | Actual Result | Status |
+|--------------|----------------------------------------|-------------------------------------------------|----------------|--------|
+| ACC-01       | Access account page while logged out   | Redirected to login page or access denied       |                | [ ]    |
+| ACC-02       | Update profile picture                 | New picture is saved and displayed              |                | [ ]    |
+| ACC-03       | Update profile description             | New description saved and visible               |                | [ ]    |
+
+---
+
+## 🏠 Main Page – Content Navigation
+
+| Test Case ID | Description                                      | Expected Result                                | Actual Result | Status |
+|--------------|--------------------------------------------------|-------------------------------------------------|----------------|--------|
+| MAIN-01      | Top tracks displayed                             | Track list appears on load                      |                | [ ]    |
+| MAIN-02      | Click on a track/album/artist                    | Redirects to correct subsite                    |                | [ ]    |
+
+---
+
+## 🎵 Playlist Manager Panel
+
+| Test Case ID | Description                           | Expected Result                                      | Actual Result | Status |
+|--------------|---------------------------------------|-----------------------------------------------------|----------------|--------|
+| PL-01        | Open playlist manager after login     | Playlist panel appears                              |                | [ ]    |
+| PL-02        | Click on a playlist                   | Navigates to that playlist's page                   |                | [ ]    |
+| PL-03        | Create new playlist with + button     | Playlist is created and added to the list           |                | [ ]    |
+
+---
+
+## ▶️ Track Player Controls
+
+| Test Case ID | Description                 | Expected Result                                      | Actual Result | Status |
+|--------------|-----------------------------|-----------------------------------------------------|----------------|--------|
+| PLAYER-01    | Play/Pause toggle           | Music plays or pauses accordingly                   |                | [ ]    |
+| PLAYER-02    | Skip forward/backward       | Skips to next/previous track                        |                | [ ]    |
+| PLAYER-03    | Shuffle                     | Tracks played in random order                       |                | [ ]    |
+| PLAYER-04    | Like track                  | Track added to 'Liked' playlist                     |                | [ ]    |
+| PLAYER-05    | Add to playlist             | Track added to selected playlist                    |                | [ ]    |
+| PLAYER-06    | Adjust volume               | Volume changes based on slider                      |                | [ ]    |
+
+---
+
+## 🧩 UI & Panels Behavior
+
+| Test Case ID | Description                                 | Expected Result                                        | Actual Result | Status |
+|--------------|---------------------------------------------|--------------------------------------------------------|----------------|--------|
+| UI-01        | Track opened                                | Player panel appears next to main section              |                | [ ]    |
+| UI-02        | Logged in user opens track                  | Playlist manager panel appears as well                 |                | [ ]    |
+| UI-03        | Drag and reorder panels                     | Panels reorder as expected and maintain functionality  |                | [ ]    |
+
+---
+
+## 🔍 Search Functionality
+
+| Test Case ID | Description                                      | Expected Result                                        | Actual Result | Status |
+|--------------|--------------------------------------------------|--------------------------------------------------------|----------------|--------|
+| SEARCH-01    | Typing in search bar shows dropdown              | Suggestions appear based on input                      |                | [ ]    |
+| SEARCH-02    | Click on suggestion or filter                    | Fills into search bar correctly                        |                | [ ]    |
+| SEARCH-03    | Press Enter with valid term + filter             | Navigates to search results page with correct results  |                | [ ]    |
+
+---
+
+## 🧪 Cross-Browser Testing (Optional Section)
+
+| Test Case ID | Browser        | Key Functions Tested       | Works as Expected? | Notes       |
+|--------------|----------------|----------------------------|---------------------|-------------|
+| BROWSER-01   | Chrome          | Full app                   |                     |             |
+| BROWSER-02   | Firefox         | Full app                   |                     |             |
+| BROWSER-03   | Safari (Mac/iOS)| Full app                   |                     |             |
+| BROWSER-04   | Edge            | Full app                   |                     |             |
