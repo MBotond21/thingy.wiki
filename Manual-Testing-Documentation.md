@@ -1,13 +1,13 @@
 # 🎧 Thingy – Manual Testing Document
 
-## 📋 Legend
+## Legend
 - ✅ = Pass
 - ❌ = Fail
 - 🚧 = Not yet tested
 
 ---
 
-## 🔐 Authentication (Register + Login)
+## Authentication (Register + Login)
 
 | Test Case ID | Description                   | Expected Result                              | Actual Result | Status |
 |--------------|-------------------------------|-----------------------------------------------|----------------|--------|
@@ -18,7 +18,7 @@
 
 ---
 
-## 👤 Account Page
+## Account Page
 
 | Test Case ID | Description                            | Expected Result                                | Actual Result | Status |
 |--------------|----------------------------------------|-------------------------------------------------|----------------|--------|
@@ -28,7 +28,7 @@
 
 ---
 
-## 🏠 Main Page – Content Navigation
+## Main Page – Content Navigation
 
 | Test Case ID | Description                                      | Expected Result                                | Actual Result | Status |
 |--------------|--------------------------------------------------|-------------------------------------------------|----------------|--------|
@@ -37,7 +37,7 @@
 
 ---
 
-## 🎵 Playlist Manager Panel
+## Playlist Manager Panel
 
 | Test Case ID | Description                           | Expected Result                                      | Actual Result | Status |
 |--------------|---------------------------------------|-----------------------------------------------------|----------------|--------|
@@ -47,7 +47,7 @@
 
 ---
 
-## ▶️ Track Player Controls
+## Main Player Controls
 
 | Test Case ID | Description                 | Expected Result                                      | Actual Result | Status |
 |--------------|-----------------------------|-----------------------------------------------------|----------------|--------|
@@ -60,7 +60,7 @@
 
 ---
 
-## 🧩 UI & Panels Behavior
+## UI & Panels Behavior
 
 | Test Case ID | Description                                 | Expected Result                                        | Actual Result | Status |
 |--------------|---------------------------------------------|--------------------------------------------------------|----------------|--------|
@@ -70,7 +70,7 @@
 
 ---
 
-## 🔍 Search Functionality
+## Search Functionality
 
 | Test Case ID | Description                                      | Expected Result                                        | Actual Result | Status |
 |--------------|--------------------------------------------------|--------------------------------------------------------|----------------|--------|
@@ -80,11 +80,10 @@
 
 ---
 
-## 🧪 Cross-Browser Testing (Optional Section)
+## Cross-Browser Testing (Optional Section)
 
 | Test Case ID | Browser        | Key Functions Tested       | Works as Expected? | Notes       |
 |--------------|----------------|----------------------------|---------------------|-------------|
 | BROWSER-01   | Chrome          | Full app                   |                     |             |
 | BROWSER-02   | Firefox         | Full app                   |                     |             |
-| BROWSER-03   | Safari (Mac/iOS)| Full app                   |                     |             |
 | BROWSER-04   | Edge            | Full app                   |                     |             |
