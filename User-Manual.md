@@ -11,8 +11,6 @@ Thingy is a music player app that lets you listen to music with a unique and per
 3. Open the app in your browser (localhost if developing).
 4. Browse music, create playlists, and enjoy!
 
-![image](https://github.com/user-attachments/assets/6ff06fd5-96d1-4eb1-84bb-2f19cbdcbbaf)
-
 ## 🔧 Requirements
 
 - Internet connection
