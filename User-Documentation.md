@@ -24,7 +24,7 @@ Thingy is a music player app that lets you listen to music with a unique and per
 - Integration with a third-party music API
 - Responsive design for mobile and desktop
 
-## How to navigate the site
+## 🧭 How to navigate the site
 
 ### Login / Register
 
