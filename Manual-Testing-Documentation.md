@@ -87,6 +87,6 @@
 
 | Test Case ID | Browser        | Key Functions Tested       | Works as Expected? | Notes       |
 |--------------|----------------|----------------------------|---------------------|-------------|
-| BROWSER-01   | Chrome          | Full app                   | ✅ |             |
+| BROWSER-01   | Chrome          | Full app                   |          ✅        |             |
 | BROWSER-02   | Firefox         | Full app                   | ✅ |             |
 | BROWSER-04   | Edge            | Full app                   | ✅ |             |
